@@ -1,3 +1,28 @@
+## 0.9.0 (2026-12-15)
+
+### 🚀 Features
+
+- manage chief and deputy arbiters
+- Improve alphabetical pairings print format
+- show "Re-Sort" label when tournament has paired rounds
+
+### 🩹 Fixes
+
+- prevent internal error when unrated players have missing birth date
+- preserve TRF26 imports and pairing configuration
+- preserve decimal precision in points and progressive scores calculations
+- improve TRF26 compliance for individual tournaments
+- preserve rating lists and report failed updates correctly
+- update unpaired player absences when entering or correcting results (draw and/or loss)
+- use the public tournament short key for ChessResults links when publishing from Desktop edition
+- Refine VCE/VCT field policies and preserve Desktop SYNC state
+- preserve the paired roster during Desktop–Cloud sync
+- prevent late-entry overwrites and honor fixed board offsets
+- preserve comparison symbols in ChessResults published text
+- handle undefined points in TRF pairing import
+- skip invalid events during workspace initialisation
+- improve Desktop records sorting to ensure consistency with Cloud edition
+
 ## 0.8.0 (2026-11-23)
 
 ### 🚀 Features

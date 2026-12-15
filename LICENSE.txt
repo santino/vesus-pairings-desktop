@@ -3,7 +3,7 @@
                       Vesus Pairings (Desktop Edition)
                      Copyright (c) 2026 Santino Puleio
                         https://vesus.org/pairings
-                      Version 0.8.0 - 2026-11-22
+                      Version 0.9.0 - 2026-12-15
                              All Rights Reserved
 ================================================================================
 
