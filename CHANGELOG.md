@@ -1,3 +1,19 @@
+## 0.10.0 (2026-12-31)
+
+### 🚀 Features
+
+- add FSI (Italian Chess Federation) title norms report
+- add FIDE title norms report
+- Move FIDE IDs from events to tournaments
+- Add support for custom rating lists in addition to integrated rating lists
+- support multiple administrative divisions in event filters
+
+### 🩹 Fixes
+
+- correct country metadata and update some administrative divisions data
+- improve TRF import compatibility and preserve tournament settings
+- allow editing and deleting newly added tournaments in Desktop Pairings
+
 ## 0.9.0 (2026-12-15)
 
 ### 🚀 Features
